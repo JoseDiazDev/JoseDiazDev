@@ -1,16 +1,20 @@
-## Hi there 👋
+**Hey there! 👋**
 
-<!--
-**JoseDiazDev/JoseDiazDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jose, a software engineer based in Nevada.
 
-Here are some ideas to get you started:
+I spend most of my time learning, solving problems, and building projects while continuing to expand my skill set.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is Python, Django, PostgreSQL, and modern web technologies. My favorite tools are Notion, VS Code, and NeetCode.
+
+I've got a few pinned projects here, but my favorite is the SpatialBlend project.
+
+SpatialBlend is a full-stack web application that generates spatial frequency blended images with real-time visualization.
+
+It was built using Python, Django, PostgreSQL, Node.js, and Tailwind.
+
+**Fun Facts**
+
+- I have two small dog
+- I don't drink coffee or tea
+- Attack on Titan is my favorite anime
+- Hobbies: gaming, gym, buildings projects
